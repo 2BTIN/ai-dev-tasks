@@ -4,6 +4,8 @@ Welcome to **AI Dev Tasks**! This repository provides a collection of markdown f
 
 Stop wrestling with monolithic AI requests and start guiding your AI collaborator step-by-step!
 
+> Agent test marker (2026-01-13): verifying automated commit/push from Cursor Cloud Agent.
+
 ## ✨ The Core Idea
 
 Building complex features with AI can sometimes feel like a black box. This workflow aims to bring structure, clarity, and control to the process by:
